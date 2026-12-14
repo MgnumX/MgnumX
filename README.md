@@ -1,76 +1,29 @@
-<div align="center">
+Independent automation developer in Quillabamba, Cusco, Peru. I build Python data pipelines, applied AI workflows, and offline-first web tools that fit alongside the software teams already run.
 
-<img src="assets/banner.svg" alt="Juan Emilio Morillo Sánchez — self-taught developer in Quillabamba, Cusco, Peru">
-
-I build small Python tools for people who need messy data turned into
-something usable — job-market scrapers, audio analysis, and LLM-backed
-apps — and I document them so you can run them.
-
-<img src="assets/caps.svg" alt="Python, FastAPI and Playwright">
-
-</div>
-
-<p align="center"><img src="assets/rule.svg" alt="" width="560"></p>
+Site and services: [mgnumx.github.io](https://mgnumx.github.io/) · White-label for agencies: [/partners](https://mgnumx.github.io/partners/) · Email: [juane.morillo@outlook.com](mailto:juane.morillo@outlook.com)
 
 ## Selected work
 
-### <img src="assets/dot-jobs.svg" alt="" width="14" height="14"> [jobs-es](https://github.com/MgnumX/jobs-es) — Spanish job-market scraper
+- **[libreta-barrio-fiado](https://github.com/MgnumX/libreta-barrio-fiado)**: Offline-first store credit PWA for neighborhood shops in Peru. Command bar, IndexedDB storage, WhatsApp receipts, zero backend. ([Live PWA](https://mgnumx.github.io/libreta-barrio-fiado/) · [Case study](https://mgnumx.github.io/work/libreta-barrio-fiado/))
+- **[webfactory](https://github.com/MgnumX/webfactory)**: Open-source agent workflow for building business websites through brief, source-checked research, design, and independent QA (`v1.1.0`, CI green, MIT). ([Case study](https://mgnumx.github.io/work/webfactory/))
+- **[oniro](https://github.com/MgnumX/oniro)**: Local-first Spanish dream journal using FastAPI, SQLite, Markdown/JSON export, and save-first Ollama/OpenAI fallback. ([Case study](https://mgnumx.github.io/work/oniro/))
+- **[jobs-es](https://github.com/MgnumX/jobs-es)**: Nine-source Spanish job scraper with hourly pay guardrails, SQLite deduplication, standalone HTML report, and 16 offline pytest checks. ([Case study](https://mgnumx.github.io/work/jobs-es/))
+- **[retail-kpi-dashboard](https://github.com/MgnumX/retail-kpi-dashboard)**: Python, Pandas, and Plotly pipeline generating 5,000 synthetic retail orders and a zero-server HTML dashboard. ([Live demo](https://mgnumx.github.io/retail-kpi-dashboard/) · [Case study](https://mgnumx.github.io/work/retail-kpi-dashboard/))
+- **[scraper-empleos](https://github.com/MgnumX/scraper-empleos)**: Config-driven Python ATS job scraper with 24-hour HTTP disk cache, rate limiting, and 12 deterministic tests. Superseded by `jobs-es` for new portals. ([Case study](https://mgnumx.github.io/work/scraper-empleos/))
 
-Nine job-portal adapters behind a single interface, salary normalization with
-guardrails written from real parser regressions, SQLite storage, and a
-standalone offline HTML report. 16 offline tests, CI on every push. Adding a
-portal is one file.
+## Lab & independent work
 
-<img src="assets/chips-jobs.svg" alt="Stack: Python, httpx, SQLite, pytest, GitHub Actions">
+- **[dj-ai](https://github.com/MgnumX/dj-ai)**: Local BPM and Camelot key DJ set planner prototype (8 pure-logic tests on synthetic WAVs). ([Notes](https://mgnumx.github.io/work/dj-ai/))
+- **[qa-playwright-demo](https://github.com/MgnumX/qa-playwright-demo)**: Four deterministic Playwright E2E specs against public demo sites.
+- **[detroit-japolice-chrono](https://github.com/MgnumX/detroit-japolice-chrono)**: Zero-dependency Web Audio API synth and Canvas oscilloscope. ([Live](https://mgnumx.github.io/detroit-japolice-chrono/))
+- **[marihuaneros.com](https://marihuaneros.com)**: Independent Spanish publication on cannabis culture and legislation, built with Astro on Cloudflare Pages. Own product, separate from client services.
 
-### <img src="assets/dot-marihuaneros.svg" alt="" width="14" height="14"> [marihuaneros](https://marihuaneros.com) — independent publication
+## Scope & limits
 
-Static Astro site with its own editorial and SEO validator that runs on every
-build, automatic Open Graph image generation, and deploy to Cloudflare Pages
-only from `main`. No UI framework, no backend.
-
-<img src="assets/chips-marihuaneros.svg" alt="Stack: Astro, TypeScript, Cloudflare Pages">
-
-### <img src="assets/dot-scraper.svg" alt="" width="14" height="14"> [scraper-empleos](https://github.com/MgnumX/scraper-empleos) — ATS job scraper
-
-Rate-limited ATS scraper with a 24-hour cache and 12 deterministic tests.
-
-<img src="assets/chips-scraper.svg" alt="Stack: Python, pytest">
-
-### <img src="assets/dot-qa.svg" alt="" width="14" height="14"> [qa-playwright-demo](https://github.com/MgnumX/qa-playwright-demo) — E2E suite
-
-Four deterministic Playwright tests against public demo sites, wired for CI.
-
-<img src="assets/chips-qa.svg" alt="Stack: Playwright, JavaScript">
-
-### <img src="assets/dot-dj-ai.svg" alt="" width="14" height="14"> [dj-ai](https://github.com/MgnumX/dj-ai) — audio analysis and DJ-set planner
-
-Analyzes local tracks and plans harmonic, BPM-aware sets before cutting segments and mixing them.
-
-<img src="assets/chips-dj-ai.svg" alt="Stack: Python, librosa, NumPy, SciPy, pytest">
-
-### <img src="assets/dot-oniro.svg" alt="" width="14" height="14"> [oniro](https://github.com/MgnumX/oniro) — Spanish-first dream journal
-
-Stores entries in local SQLite and requests Spanish interpretations from an OpenAI-compatible LLM; includes a PWA and spec-first project docs.
-
-<img src="assets/chips-oniro.svg" alt="Stack: Python, FastAPI, SQLite, LLM, pytest">
-
-<p align="center"><img src="assets/rule.svg" alt="" width="560"></p>
-
-## Earlier: data analysis portfolio
-
-> [!NOTE]
-> Dashboards and ETL from before I focused on Python tooling.
-
-- [Retail KPI Dashboard](https://mgnumx.github.io/retail-kpi-dashboard/) — synthetic data generator plus an interactive dashboard with no backend. `Python` `Plotly` `Pandas`
-- [Global Video Game Sales](https://github.com/MgnumX/gaming-bi-dashboard) — ETL and feature engineering over 8,500+ records. `Python` `Pandas`
-- [Brutalist Data Analytics](https://github.com/MgnumX/portfolio_data_project) — SQL window functions, MoM growth, EDA notebook. `SQLite` `Pandas` `Seaborn`
-
-<p align="center"><img src="assets/rule.svg" alt="" width="560"></p>
+I take on bounded Python automation, FastAPI/SQLite tools, offline PWAs, and white-label web implementation. I do not build proxy-evasion scrapers for gated directories, and synthetic demos are labeled explicitly as synthetic.
 
 ## Contact
 
-[juane.morillo@outlook.com](mailto:juane.morillo@outlook.com) ·
-[LinkedIn](https://www.linkedin.com/in/juan-emilio-morillo-sanchez-358251274)
+**[See services and scope](https://mgnumx.github.io/services/)** · [juane.morillo@outlook.com](mailto:juane.morillo@outlook.com) · [LinkedIn](https://www.linkedin.com/in/juan-emilio-morillo-sanchez-358251274/)
 
-<!-- Owner: Juan Emilio Morillo Sánchez. Last reviewed: 2026-11-14. Review triggers: major release, new project, role change. -->
+<!-- Owner: Juan Emilio Morillo Sánchez. Last reviewed: 2026-12-14. Review triggers: major release, new case study, service offer change. -->
