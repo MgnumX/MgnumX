@@ -4,11 +4,11 @@
 
 <br />
 
-<a href="https://mgnumx.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-mgnumx.github.io-171814?style=for-the-badge&labelColor=ff6335" alt="Portfolio" /></a>
-<a href="https://mgnumx.github.io/es/"><img src="https://img.shields.io/badge/🇵🇪_Versión_ES-/es/-171814?style=for-the-badge&labelColor=292a23" alt="Spanish site" /></a>
-<a href="https://mgnumx.github.io/partners/"><img src="https://img.shields.io/badge/🤝_Agencies-White--Label-171814?style=for-the-badge&labelColor=292a23" alt="Agencies" /></a>
-<a href="mailto:juane.morillo@outlook.com"><img src="https://img.shields.io/badge/✉️_Email-Outlook-171814?style=for-the-badge&labelColor=292a23" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/juan-emilio-morillo-sanchez-358251274/"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-171814?style=for-the-badge&labelColor=292a23" alt="LinkedIn" /></a>
+<a href="https://mgnumx.github.io/"><img src="https://img.shields.io/badge/Portfolio-mgnumx.github.io-171814?style=flat-square&logo=safari&logoColor=faf8f0&labelColor=ff6335" alt="Portfolio" /></a>
+<a href="https://mgnumx.github.io/es/"><img src="https://img.shields.io/badge/ES-Versi%C3%B3n_ES-171814?style=flat-square&labelColor=292a23" alt="Spanish site" /></a>
+<a href="https://mgnumx.github.io/partners/"><img src="https://img.shields.io/badge/Agencies-White--Label-171814?style=flat-square&labelColor=292a23" alt="Agencies" /></a>
+<a href="mailto:juane.morillo@outlook.com"><img src="https://img.shields.io/badge/Email-Outlook-171814?style=flat-square&logo=minutemailer&logoColor=faf8f0&labelColor=292a23" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/juan-emilio-morillo-sanchez-358251274/"><img src="https://img.shields.io/badge/LinkedIn-Connect-171814?style=flat-square&logo=linkedin&logoColor=faf8f0&labelColor=292a23" alt="LinkedIn" /></a>
 
 <br />
 
@@ -37,7 +37,7 @@ Every project below ships with **public code**, **explicit limits**, and either 
     <td width="50%" valign="top">
       <h3>🧾 <code>libreta-barrio-fiado</code> &nbsp;<sub><code>LIVE PWA</code></sub></h3>
       <p><b>Offline-first store credit ledger</b> built for neighborhood shops in Peru. Fast command parser, local <b>IndexedDB</b> storage, and one-tap WhatsApp receipts — zero backend cost.</p>
-      <p>📴 Works without signal · 💬 WhatsApp receipts · 🪶 Vanilla JS</p>
+      <p>⚡ Works without signal · 💬 WhatsApp receipts · 🪶 Vanilla JS</p>
       <p>
         <a href="https://mgnumx.github.io/libreta-barrio-fiado/"><code>🌐 Live PWA</code></a> &nbsp;
         <a href="https://mgnumx.github.io/work/libreta-barrio-fiado/"><code>📖 Case Study</code></a> &nbsp;
