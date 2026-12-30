@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="MgnumX — Juan Emilio Morillo Sánchez">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171814"/>
+      <stop offset="65%" stop-color="#1d1e18"/>
+      <stop offset="100%" stop-color="#25211a"/>
+    </linearGradient>
+    <linearGradient id="flameGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43d11"/>
+      <stop offset="55%" stop-color="#ff6335"/>
+      <stop offset="100%" stop-color="#ff936a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6335" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#171814" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2d2f27" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+
+  <!-- Andean ridge silhouette (subtle right side) -->
+  <path d="M 650 320 L 745 210 L 800 245 L 895 140 L 970 205 L 1035 120 L 1115 190 L 1165 155 L 1200 185 L 1200 320 Z" fill="url(#ridge)"/>
+  <path d="M 650 320 L 745 210 L 800 245 L 895 140 L 970 205 L 1035 120 L 1115 190 L 1165 155 L 1200 185" fill="none" stroke="#ff6335" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M 760 320 L 860 225 L 925 262 L 1015 182 L 1095 245 L 1200 198" fill="none" stroke="#faf8f0" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="4 6"/>
+
+  <!-- Outer hairline border & top flame bar -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="13.5" fill="none" stroke="#36382f" stroke-width="1.5"/>
+  <rect x="0" y="0" width="520" height="4" rx="2" fill="url(#flameGlow)"/>
+
+  <!-- Top meta line -->
+  <circle cx="62" cy="48" r="4.5" fill="#4ade80"/>
+  <circle cx="62" cy="48" r="8" fill="#4ade80" fill-opacity="0.22"/>
+  <text x="80" y="52.5" fill="#d6d3c4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.6">QUILLABAMBA, CUSCO · PERU  //  GMT-5</text>
+
+  <!-- Brand emblem (exact MgnumX mark from mgnumx.github.io) -->
+  <g transform="translate(56, 86)">
+    <rect width="74" height="68" rx="12" fill="#20211c" stroke="#3a3c33" stroke-width="1.2"/>
+    <g transform="translate(16, 16)">
+      <path fill="#faf8f0" d="M1 3h10l27 30H28zM14 3h6l7 8-3 3.5zM1 33l13-15 4.8 5.4-8.4 9.6z"/>
+      <path fill="#ff6335" d="M31 3h10L26 20l-5-5.6zM14 33l6-7 3 3.35L19.8 33z"/>
+    </g>
+  </g>
+
+  <!-- Main identity -->
+  <text x="150" y="114" fill="#faf8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">Juan Emilio Morillo Sánchez</text>
+  <text x="150" y="144" fill="#ff784f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="0.4">@MgnumX  ·  Python Automation &amp; Applied AI Developer</text>
+
+  <!-- Sharp hook -->
+  <text x="56" y="206" fill="#faf8f0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="28">“I automate the busywork — simple, inspectable systems.”</text>
+  <text x="56" y="236" fill="#b4b1a3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Data pipelines · Offline-first PWAs · FastAPI / SQLite tools · Deterministic test suites</text>
+
+  <!-- Bottom verified capability pills -->
+  <g transform="translate(56, 260)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="136" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <text x="68" y="19" fill="#faf8f0" text-anchor="middle">🐍 PYTHON 3.11+</text>
+
+    <rect x="148" y="0" width="152" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <text x="224" y="19" fill="#faf8f0" text-anchor="middle">⚡ FASTAPI / SQLITE</text>
+
+    <rect x="312" y="0" width="136" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <text x="380" y="19" fill="#faf8f0" text-anchor="middle">📴 OFFLINE PWAs</text>
+
+    <rect x="460" y="0" width="166" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <text x="543" y="19" fill="#faf8f0" text-anchor="middle">✅ 121 OFFLINE TESTS</text>
+
+    <rect x="638" y="0" width="176" height="30" rx="6" fill="#2f1c15" stroke="#ff6335" stroke-opacity="0.7"/>
+    <text x="726" y="19" fill="#ff9473" text-anchor="middle">🌐 MGNUMX.GITHUB.IO</text>
+  </g>
+</svg>
