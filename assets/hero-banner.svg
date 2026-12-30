@@ -19,25 +19,23 @@
     </pattern>
   </defs>
 
-  <!-- Canvas -->
   <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
   <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
 
-  <!-- Andean ridge silhouette (subtle right side) -->
+  <!-- Andean ridge silhouette -->
   <path d="M 650 320 L 745 210 L 800 245 L 895 140 L 970 205 L 1035 120 L 1115 190 L 1165 155 L 1200 185 L 1200 320 Z" fill="url(#ridge)"/>
   <path d="M 650 320 L 745 210 L 800 245 L 895 140 L 970 205 L 1035 120 L 1115 190 L 1165 155 L 1200 185" fill="none" stroke="#ff6335" stroke-opacity="0.45" stroke-width="1.5"/>
   <path d="M 760 320 L 860 225 L 925 262 L 1015 182 L 1095 245 L 1200 198" fill="none" stroke="#faf8f0" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="4 6"/>
 
-  <!-- Outer hairline border & top flame bar -->
   <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="13.5" fill="none" stroke="#36382f" stroke-width="1.5"/>
   <rect x="0" y="0" width="520" height="4" rx="2" fill="url(#flameGlow)"/>
 
-  <!-- Top meta line -->
+  <!-- Status & location -->
   <circle cx="62" cy="48" r="4.5" fill="#4ade80"/>
   <circle cx="62" cy="48" r="8" fill="#4ade80" fill-opacity="0.22"/>
   <text x="80" y="52.5" fill="#d6d3c4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.6">QUILLABAMBA, CUSCO · PERU  //  GMT-5</text>
 
-  <!-- Brand emblem (exact MgnumX mark from mgnumx.github.io) -->
+  <!-- Exact MgnumX geometric mark -->
   <g transform="translate(56, 86)">
     <rect width="74" height="68" rx="12" fill="#20211c" stroke="#3a3c33" stroke-width="1.2"/>
     <g transform="translate(16, 16)">
@@ -46,29 +44,32 @@
     </g>
   </g>
 
-  <!-- Main identity -->
   <text x="150" y="114" fill="#faf8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">Juan Emilio Morillo Sánchez</text>
   <text x="150" y="144" fill="#ff784f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="0.4">@MgnumX  ·  Python Automation &amp; Applied AI Developer</text>
 
-  <!-- Sharp hook -->
   <text x="56" y="206" fill="#faf8f0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="28">“I automate the busywork — simple, inspectable systems.”</text>
   <text x="56" y="236" fill="#b4b1a3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Data pipelines · Offline-first PWAs · FastAPI / SQLite tools · Deterministic test suites</text>
 
-  <!-- Bottom verified capability pills -->
-  <g transform="translate(56, 260)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
-    <rect x="0" y="0" width="136" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
-    <text x="68" y="19" fill="#faf8f0" text-anchor="middle">🐍 PYTHON 3.11+</text>
+  <!-- Crisp geometric pills (no OS-dependent emojis) -->
+  <g transform="translate(56, 260)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.5">
+    <rect x="0" y="0" width="142" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <circle cx="16" cy="15" r="3.5" fill="#ff6335"/>
+    <text x="28" y="19" fill="#faf8f0">PYTHON 3.11+</text>
 
-    <rect x="148" y="0" width="152" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
-    <text x="224" y="19" fill="#faf8f0" text-anchor="middle">⚡ FASTAPI / SQLITE</text>
+    <rect x="154" y="0" width="156" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <circle cx="170" cy="15" r="3.5" fill="#4ade80"/>
+    <text x="182" y="19" fill="#faf8f0">FASTAPI / SQLITE</text>
 
-    <rect x="312" y="0" width="136" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
-    <text x="380" y="19" fill="#faf8f0" text-anchor="middle">📴 OFFLINE PWAs</text>
+    <rect x="322" y="0" width="142" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <circle cx="338" cy="15" r="3.5" fill="#facc15"/>
+    <text x="350" y="19" fill="#faf8f0">OFFLINE PWAs</text>
 
-    <rect x="460" y="0" width="166" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
-    <text x="543" y="19" fill="#faf8f0" text-anchor="middle">✅ 121 OFFLINE TESTS</text>
+    <rect x="476" y="0" width="174" height="30" rx="6" fill="#23251e" stroke="#3f4237"/>
+    <circle cx="492" cy="15" r="3.5" fill="#4ade80"/>
+    <text x="504" y="19" fill="#faf8f0">121 OFFLINE TESTS</text>
 
-    <rect x="638" y="0" width="176" height="30" rx="6" fill="#2f1c15" stroke="#ff6335" stroke-opacity="0.7"/>
-    <text x="726" y="19" fill="#ff9473" text-anchor="middle">🌐 MGNUMX.GITHUB.IO</text>
+    <rect x="662" y="0" width="166" height="30" rx="6" fill="#2f1c15" stroke="#ff6335" stroke-opacity="0.75"/>
+    <circle cx="678" cy="15" r="3.5" fill="#ff6335"/>
+    <text x="690" y="19" fill="#ff9473">MGNUMX.GITHUB.IO</text>
   </g>
 </svg>
